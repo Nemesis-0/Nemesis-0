@@ -43,7 +43,7 @@ Faculty-supervised undergraduate research on climate catastrophe risk, contribut
 ### Statistical Modeling & Optimization
 
 - **[Stockout-Aware Replenishment Optimization for Perishable Retail](https://github.com/Nemesis-0/stockout-aware-replenishment-optimization)**  
-  Reconstructed demand under stockouts and linked temporally validated forecasts to multi-period replenishment optimization under shared capacity and inventory carryover, with service-allocation and sensitivity analyses.
+  Linked stockout-aware demand reconstruction and time-ordered forecasting to multi-period replenishment optimization, evaluating how improved demand information affects decisions under shared capacity constraints.
 
 - **[District-Day Count Modeling of Police Incident Reports](https://github.com/Nemesis-0/sfpd-district-day-count-modeling)**  
   Constructed district-day panels with PySpark and Spark SQL; analyzed report counts using negative binomial regression and GEE, with overdispersion and temporal-dependence diagnostics.
