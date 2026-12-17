@@ -12,13 +12,17 @@
 
 ---
 
-## Research Experience
+## Faculty-Supervised Undergraduate Research
 
-**Illinois Mathematics Lab — In-Game Win Probabilities**  
-Faculty-supervised undergraduate research on in-game win probabilities, with contributions to statistical modeling, data validation, and research documentation.
+**Illinois Mathematics Lab — In-Game Win Probabilities**
 
-**Illinois Risk Lab — Climate Catastrophe Risk**  
-Faculty-supervised undergraduate research on climate catastrophe risk, contributing to research code, data-quality assessment, reproducibility, and technical documentation.
+- Developed statistical benchmarks to evaluate ESPN’s in-game NBA win probabilities.
+- Used matched neural models to test whether scoring history adds predictive value beyond the current game state.
+
+**Illinois Risk Lab — Climate Catastrophe Risk**
+
+- Defined physically motivated storm criteria and implemented motion-aware tracking for hail prediction.
+- Evaluated reanalysis-to-forecast model transfer through controlled comparisons across forecast horizons.
 
 ---
 
