@@ -17,7 +17,7 @@
 **Illinois Mathematics Lab — In-Game Win Probabilities**  
 Faculty-supervised undergraduate research on in-game win probabilities, with contributions to statistical modeling, data validation, and research documentation.
 
-**Illinois Risk Lab — Climate Catastrophe Risk (Confidential Project)**  
+**Illinois Risk Lab — Climate Catastrophe Risk**  
 Faculty-supervised undergraduate research on climate catastrophe risk, contributing to research code, data-quality assessment, reproducibility, and technical documentation.
 
 ---
