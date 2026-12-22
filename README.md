@@ -12,7 +12,7 @@
 
 ---
 
-## Faculty-Supervised Undergraduate Research
+## Faculty-Supervised Research
 
 **Illinois Mathematics Lab — In-Game Win Probabilities**
 
