@@ -31,7 +31,7 @@
 ### Model Reliability & Interpretability
 
 - **[Clinical Risk Transportability Across Health Systems](https://github.com/Nemesis-0/clinical-risk-transportability)**  
-  All three models overestimated average sepsis risk in a second health system. For LightGBM, updating the intercept alone reduced log loss about as much as updating both intercept and slope.
+  Validated three sepsis risk models in a second health system. Analyzed shifts in feature availability and compared two recalibration methods using five-fold cross-fitting.
 
 - **[Interpretable AI for Dementia Screening](https://github.com/Nemesis-0/cognify-dementia-explanation)**  
   Designed LLM explanations for CognifyChallenge 2026 using the top five feature attributions. Tested whether adding documented negative findings improved a reader model’s answers.
@@ -47,7 +47,7 @@
 ### Time Series & Count Models
 
 - **[Atmospheric CO₂ Forecasting](https://github.com/Nemesis-0/atmospheric-co2-forecasting)**  
-  SARIMA had the lowest RMSE in rolling validation. On the 2024–25 holdout, its 80% prediction intervals covered only 11 of 24 monthly observations.
+  Benchmarked ETS and SARIMA models across 23 rolling forecast origins. Evaluated the selected model’s accuracy and prediction interval coverage on a two-year holdout.
 
 - **[District-Day Count Modeling of Police Incident Reports](https://github.com/Nemesis-0/sfpd-district-day-count-modeling)**  
   Constructed district-day panels with PySpark and Spark SQL; analyzed report counts using negative binomial regression and GEE, with overdispersion and temporal-dependence diagnostics.
