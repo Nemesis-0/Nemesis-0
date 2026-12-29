@@ -34,15 +34,15 @@
   Validated three sepsis risk models in a second health system. Analyzed shifts in feature availability and compared two recalibration methods using five-fold cross-fitting.
 
 - **[Interpretable AI for Dementia Screening](https://github.com/Nemesis-0/cognify-dementia-explanation)**  
-  Designed LLM explanations for CognifyChallenge 2026 using the top five feature attributions. Tested whether adding documented negative findings improved a reader model’s answers.
+  Designed LLM explanations for CognifyChallenge 2026 using a classifier’s five leading feature attributions. Tested whether listing documented absences helped a reader model answer questions about each case.
 
 ### Forecasting & Decision-Making
 
 - **[Stockout-Aware Replenishment Optimization for Perishable Retail](https://github.com/Nemesis-0/stockout-aware-replenishment-optimization)**  
-  Compared replenishment plans across 13 weeks of retail data. At equal purchasing, changing how the optimizer chose among equally good schedules reversed the simulated service ranking.
+  Compared seven-day replenishment plans based on recorded sales and reconstructed demand. Held weekly purchases fixed to test how the choice among equally optimal schedules affected simulated fill rates.
 
 - **[Weather Information and Prediction-Market Efficiency](https://github.com/Nemesis-0/weather-prediction-market)**  
-  Tested whether public weather forecasts add information beyond market prices. Traced 76 repeated quotes with apparent pricing discrepancies to four thresholds already crossed on the settlement page.
+  Tested whether NOAA forecasts improved predictions beyond market prices. Examined how prices responded to forecast revisions and checked apparent pricing gaps against observed temperatures.
 
 ### Time Series & Count Models
 
@@ -50,7 +50,7 @@
   Benchmarked ETS and SARIMA models across 23 rolling forecast origins. Evaluated the selected model’s accuracy and prediction interval coverage on a two-year holdout.
 
 - **[District-Day Count Modeling of Police Incident Reports](https://github.com/Nemesis-0/sfpd-district-day-count-modeling)**  
-  Constructed district-day panels with PySpark and Spark SQL; analyzed report counts using negative binomial regression and GEE, with overdispersion and temporal-dependence diagnostics.
+  Built a panel of 29,220 district-days with PySpark and Spark SQL. Fitted negative binomial models and tested how assumptions about serial dependence affected seasonal comparisons.
 
 ---
 
