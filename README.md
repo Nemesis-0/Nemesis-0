@@ -14,12 +14,12 @@
 
 ## Faculty-Supervised Research
 
-**Illinois Mathematics Lab — In-Game Win Probabilities**
+**Illinois Mathematics Lab — In-Game Win Probabilities** · *Mentored by A. J. Hildebrand*
 
 - Developed statistical benchmarks to evaluate ESPN’s in-game NBA win probabilities.
 - Used matched neural models to test whether scoring history adds predictive value beyond the current game state.
 
-**Illinois Risk Lab — Climate Catastrophe Risk**
+**Illinois Risk Lab — Climate Catastrophe Risk** · *Mentored by Robert J. Trapp*
 
 - Defined physically motivated storm criteria and implemented motion-aware tracking for hail prediction.
 - Evaluated reanalysis-to-forecast model transfer through controlled comparisons across forecast horizons.
@@ -34,7 +34,7 @@
   Validated three sepsis risk models in a second health system. Analyzed shifts in feature availability and compared two recalibration methods using five-fold cross-fitting.
 
 - **[Interpretable AI for Dementia Screening](https://github.com/Nemesis-0/cognify-dementia-explanation)**  
-  Designed LLM explanations for CognifyChallenge 2026 using a classifier’s five leading feature attributions. Tested whether listing documented absences helped a reader model answer questions about each case.
+  Designed LLM explanations for CognifyChallenge 2026 using a classifier’s five leading feature attributions. Tested how reporting absent findings affected automated question answering and how punctuation affected text similarity scores.
 
 ### Forecasting & Decision-Making
 
@@ -58,4 +58,4 @@
 
 Bai, Z., **Chen, M.†**, et al. (2024).  
 [*Application of Linear Programming in Automatic Pricing and Replenishment Strategies for Vegetable Commodities*](https://doi.org/10.61173/b9pjct51).  
-*Science and Technology of Engineering, Chemistry and Environmental Protection.* **Co-first; †Corresponding.**
+*Science and Technology of Engineering, Chemistry and Environmental Protection.* † Co-first and corresponding author.
