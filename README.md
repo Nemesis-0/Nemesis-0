@@ -1,7 +1,7 @@
 <h1 align="center">Miao Chen</h1>
 
 <p align="center">
-  Statistics @ UIUC | ML & Statistical Modeling | Reliable AI
+I study statistics at the University of Illinois Urbana-Champaign. My research asks when a better forecast changes a decision and how well a model holds up across time or populations.
 </p>
 
 <p align="center">
@@ -14,48 +14,41 @@
 
 ## Faculty-Supervised Research
 
-**Illinois Mathematics Lab — In-Game Win Probabilities**
+**[Illinois Mathematics Lab](https://iml.math.illinois.edu/fall-2026-iml-projects/) — In-Game Win Probabilities**
 
 - Developed statistical benchmarks to evaluate ESPN’s in-game NBA win probabilities.
-- Used matched neural models to test whether scoring history adds predictive value beyond the current game state.
+- Used matched neural models to test whether scoring history adds predictive value beyond the current game state. [JMM 2027 program](https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Paper/72471)
 
-**Illinois Risk Lab — Climate Catastrophe Risk**
+**[Illinois Risk Lab](https://asrm.illinois.edu/illinois-risk-lab/illinois-risk-lab-home) — Climate Catastrophe Risk**
 
 - Defined physically motivated storm criteria and implemented motion-aware tracking for hail prediction.
 - Evaluated reanalysis-to-forecast model transfer through controlled comparisons across forecast horizons.
 
----
+## Selected projects
 
-## Public Projects
+**[Replenishment under stockouts](https://github.com/Nemesis-0/stockout-aware-replenishment-optimization)**
 
-### Model Reliability & Interpretability
+In a 13-week simulation with equal weekly purchases, changing how the optimizer chose among equally optimal schedules reversed the fill-rate difference between reconstructed and sales-based forecasts, from −1.55 to +0.59 percentage points on a reconstructed demand proxy.
 
-- **[Clinical Risk Transportability Across Health Systems](https://github.com/Nemesis-0/clinical-risk-transportability)**  
-  Evaluated sepsis risk models across health systems using external validation, distribution-shift diagnostics, and cross-fitted recalibration, examining discrimination, calibration, and feature availability.
+**[Weather forecasts and prediction markets](https://github.com/Nemesis-0/weather-prediction-market)**
 
-- **[Interpretable AI for Dementia Screening](https://github.com/Nemesis-0/cognify-dementia-explanation)**  
-  Developed evidence-grounded LLM explanations from classifier predictions and feature attributions for CognifyChallenge 2026, with development-only stress testing and frozen submission settings.
+I aligned weather forecasts with market prices using archive timestamps as a proxy for availability. In one Chicago session, 76 of 78 positive modeled margins were repeated quotes on four thresholds already crossed according to the recorded settlement high.
 
-### Forecasting & Sequential Data
+**[Clinical risk across health systems](https://github.com/Nemesis-0/clinical-risk-transportability)**
 
-- **[Weather Information and Prediction-Market Efficiency](https://github.com/Nemesis-0/weather-prediction-market)**  
-  Tested whether public weather forecasts add information beyond market prices. Traced 76 repeated quotes with apparent pricing discrepancies to four thresholds already crossed on the settlement page.
+In the second system, a frozen model predicted 1.66% mean risk against a 0.97% event rate. Updating just the intercept by cross-fitting on local outcomes reduced log loss from 0.05484 to 0.05315.
 
-- **[Atmospheric CO₂ Forecasting](https://github.com/Nemesis-0/atmospheric-co2-forecasting)**  
-  Compared baseline, ETS, and SARIMA forecasts using rolling-origin validation and a final holdout, evaluating forecast accuracy, interval coverage, and residual diagnostics.
+**[Atmospheric CO₂ forecasting](https://github.com/Nemesis-0/atmospheric-co2-forecasting)**
 
-### Statistical Modeling & Optimization
+I compared seasonal forecasts at 23 rolling origins. On the final two-year holdout, the selected model's 80% prediction intervals covered only 11 of 24 monthly observations.
 
-- **[Stockout-Aware Replenishment Optimization for Perishable Retail](https://github.com/Nemesis-0/stockout-aware-replenishment-optimization)**  
-  Compared replenishment plans across 13 weeks of retail data. At equal purchasing, changing how the optimizer chose among equally good schedules reversed the simulated service ranking.
+## Other projects
 
-- **[District-Day Count Modeling of Police Incident Reports](https://github.com/Nemesis-0/sfpd-district-day-count-modeling)**  
-  Constructed district-day panels with PySpark and Spark SQL; analyzed report counts using negative binomial regression and GEE, with overdispersion and temporal-dependence diagnostics.
-
----
+- [Cognify](https://github.com/Nemesis-0/cognify-dementia-explanation) · A paired experiment tests how punctuation affects an automated explanation metric.
+- [San Francisco incident reports](https://github.com/Nemesis-0/sfpd-district-day-count-modeling) · I tested whether calendar effects held up across years and different assumptions about temporal dependence.
 
 ## Publication
 
 Bai, Z., **Chen, M.†**, et al. (2024).  
 [*Application of Linear Programming in Automatic Pricing and Replenishment Strategies for Vegetable Commodities*](https://doi.org/10.61173/b9pjct51).  
-*Science and Technology of Engineering, Chemistry and Environmental Protection.* **Co-first; †Corresponding.**
+*Science and Technology of Engineering, Chemistry and Environmental Protection.* **Co-first author · †Corresponding author.**
