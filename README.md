@@ -39,7 +39,7 @@
 ### Forecasting & Sequential Data
 
 - **[Weather Information and Prediction-Market Efficiency](https://github.com/Nemesis-0/weather-prediction-market)**  
-  Studied weather prediction-market efficiency using point-in-time reconstruction and event studies; settlement-source conditioning removed most apparent executable edges.
+  Tested whether public weather forecasts add information beyond market prices. Traced 76 repeated quotes with apparent pricing discrepancies to four thresholds already crossed on the settlement page.
 
 - **[Atmospheric CO₂ Forecasting](https://github.com/Nemesis-0/atmospheric-co2-forecasting)**  
   Compared baseline, ETS, and SARIMA forecasts using rolling-origin validation and a final holdout, evaluating forecast accuracy, interval coverage, and residual diagnostics.
@@ -47,7 +47,7 @@
 ### Statistical Modeling & Optimization
 
 - **[Stockout-Aware Replenishment Optimization for Perishable Retail](https://github.com/Nemesis-0/stockout-aware-replenishment-optimization)**  
-  Linked stockout-aware demand reconstruction and time-ordered forecasting to multi-period replenishment optimization, evaluating how improved demand information affects decisions under shared capacity constraints.
+  Compared replenishment plans across 13 weeks of retail data. At equal purchasing, changing how the optimizer chose among equally good schedules reversed the simulated service ranking.
 
 - **[District-Day Count Modeling of Police Incident Reports](https://github.com/Nemesis-0/sfpd-district-day-count-modeling)**  
   Constructed district-day panels with PySpark and Spark SQL; analyzed report counts using negative binomial regression and GEE, with overdispersion and temporal-dependence diagnostics.
