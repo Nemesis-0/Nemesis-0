@@ -14,12 +14,12 @@
 
 ## Faculty-Supervised Research
 
-**Illinois Mathematics Lab — In-Game Win Probabilities** · *Mentored by A. J. Hildebrand*
+**Illinois Mathematics Lab — In-Game Win Probabilities**
 
 - Developed statistical benchmarks to evaluate ESPN’s in-game NBA win probabilities.
 - Used matched neural models to test whether scoring history adds predictive value beyond the current game state.
 
-**Illinois Risk Lab — Climate Catastrophe Risk** · *Mentored by Robert J. Trapp*
+**Illinois Risk Lab — Climate Catastrophe Risk**
 
 - Defined physically motivated storm criteria and implemented motion-aware tracking for hail prediction.
 - Evaluated reanalysis-to-forecast model transfer through controlled comparisons across forecast horizons.
@@ -58,4 +58,4 @@
 
 Bai, Z., **Chen, M.†**, et al. (2024).  
 [*Application of Linear Programming in Automatic Pricing and Replenishment Strategies for Vegetable Commodities*](https://doi.org/10.61173/b9pjct51).  
-*Science and Technology of Engineering, Chemistry and Environmental Protection.* † Co-first and corresponding author.
+*Science and Technology of Engineering, Chemistry and Environmental Protection.* **Co-first; †Corresponding.**
