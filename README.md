@@ -34,7 +34,7 @@
   Validated three sepsis risk models in a second health system. Analyzed shifts in feature availability and compared two recalibration methods using five-fold cross-fitting.
 
 - **[Interpretable AI for Dementia Screening](https://github.com/Nemesis-0/cognify-dementia-explanation)**  
-  Designed LLM explanations for CognifyChallenge 2026 using a classifier’s five leading feature attributions. Tested how reporting absent findings affected automated question answering and how punctuation affected text similarity scores.
+  Designed LLM explanations for CognifyChallenge 2026 using a classifier’s five leading feature attributions. Tested how reporting absent findings affected automated question answering and how sensitive text similarity scores were to formatting.
 
 ### Forecasting & Decision-Making
 
